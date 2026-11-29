@@ -19,3 +19,19 @@ Sentinel Classification: Assign targets to Diagnostic, Prognostic, or Predictive
 Protocol 5: Pan-Cancer Meta-Analysis & System StabilityEnsuring the framework scales across diverse oncology datasets.
 Stability Check: Execute a pre-render validation on all network nodes to prevent memory overflow during high-density visualization.
 Universal Driver Identification: Scan the global database to identify "Master Regulators" that satisfy priority criteria across a plurality of cancer types.
+
+## Analysis code for the Cancer Research manuscript (v1.1.0)
+The `analysis/` folder contains every script used in the manuscript. Install its requirements with
+`pip install -r analysis/requirements.txt` and set the ARB_BASE environment variable to your project folder.
+
+1. `python analysis/arbodham_rebuild.py` - expression processing, networks, TMS, top 2% and multi-cancer hubs
+2. `python analysis/validate_arbodham.py` - driver and DepMap benchmarks, permutation null
+3. `python analysis/ARBODHAM_cross_validation.py` - leave-one-cancer-out weights, efficacy vs toxicity (Fig. 3A, 4B)
+4. `python analysis/purity_cnv.py` - proliferation, purity, 8q24 copy number
+5. `python analysis/survival_cox.py` and `python analysis/survival_control_v2.py` - survival meta-analysis and matched controls
+6. `python analysis/robustness.py`, `analysis/subsite_check.py`, `analysis/geo_validation.py` - robustness and GEO validation
+7. `python analysis/make_figures.py` and `python analysis/make_figures_extra.py` - figures and Supplementary_Tables.xlsx
+
+Input data are public and not included: UCSC Toil TCGA/GTEx (UCSC Xena), GENCODE v23, TCGA Pan-Cancer Clinical Data Resource,
+PanCanAtlas ABSOLUTE purity and GISTIC2 calls, DepMap 24Q4 (CRISPRGeneEffect.csv, Model.csv; https://depmap.org/portal/data_page),
+OncoKB cancer gene list and GEO GSE42568, GSE15852, GSE31210. Place downloaded files in `external/`.

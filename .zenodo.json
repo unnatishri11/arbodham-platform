@@ -1,0 +1,13 @@
+{
+  "title": "ARBODHAM: biotype-aware omics-driven target prioritization, analysis code",
+  "upload_type": "software",
+  "description": "ARBODHAM web application and complete analysis code for: Biotype-aware network prioritization reveals dependency-enriched multi-cancer hubs and a copy-number-gained 8q24.3 lncRNA module.",
+  "creators": [
+    {"name": "Srivastava, Unnati", "affiliation": "ICMR-National Institute for Research in Environmental Health, Bhopal, India"},
+    {"name": "Gurjar, Vikas", "affiliation": "ICMR-National Institute for Research in Environmental Health, Bhopal, India"},
+    {"name": "Rajasekaran, Subbiah", "affiliation": "ICMR-National Institute for Research in Environmental Health, Bhopal, India"},
+    {"name": "Kumar, Manoj", "affiliation": "ICMR-National Institute for Research in Environmental Health, Bhopal, India"},
+    {"name": "Tiwari, Rajnarayan", "affiliation": "ICMR-National Institute for Research in Environmental Health, Bhopal, India"},
+    {"name": "Mishra, Pradyumna Kumar", "affiliation": "ICMR-National Institute for Research in Environmental Health, Bhopal, India", "orcid": "0000-0002-0795-2819"}
+  ]
+}

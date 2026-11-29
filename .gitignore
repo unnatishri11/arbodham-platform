@@ -1,3 +1,14 @@
 ARCHIVE_RNA/
 pyvis_graph*.html
 __pycache__/
+
+# analysis pipeline: downloaded inputs and generated outputs are not committed
+external/
+results/
+analysis/external/
+analysis/results/
+*.tif
+*.tiff
+*.docx
+*.xlsx
+__pycache__/
